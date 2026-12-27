@@ -1,3 +1,10 @@
 # ben_otec
 
-bon appétit 
+
+astroneer✅
+beamng.drive❌
+emu switch+zelda botw❌
+haste✅
+session skate✅
+slime rancher✅
+subnautica✅

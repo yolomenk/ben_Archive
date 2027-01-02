@@ -2,7 +2,7 @@
 
 
 astroneer✅
-beamng.drive❌
+beamng.drive✅
 emu switch+zelda botw❌
 haste✅
 session skate✅
